@@ -135,3 +135,11 @@ xcodebuild \
 ## 当前状态
 
 本仓库包含一个正在持续完善的 macOS 邮件应用。核心邮件工作流已可用，后续重点包括更多服务商兼容性、附件体验、AI 搜索体验和 App Store 发布准备。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
